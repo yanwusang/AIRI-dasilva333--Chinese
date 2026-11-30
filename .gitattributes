@@ -1,0 +1,21 @@
+# git 属性配置
+# 目的：JSON 词典必须逐字节稳定，不能被换行转换破坏（哈希要能对上）
+
+* text=auto eol=lf
+
+# 词典与清单：禁用文本处理，保持原始字节
+*.json  -text
+
+# Windows 脚本：统一 CRLF
+*.bat   text eol=crlf
+*.ps1   text eol=crlf
+
+# 二进制产物（不应入库，双保险）
+*.asar  binary
+*.zip   binary
+*.png   binary
+*.jpg   binary
+*.webp  binary
+*.woff  binary
+*.woff2 binary
+*.ttf   binary

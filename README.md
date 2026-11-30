@@ -52,19 +52,18 @@ AIRI 装好后，全部前端代码压在一个 `resources/app.asar` 里（约 1
 
 ### 安装
 
-**路线 A：用现成安装包**
+**方式一：直接下载安装包（推荐普通用户）**
 
-到 [Releases](../../releases) 下载已打好补丁的 `app.asar`，覆盖到：
+1. 到 [Releases](../../releases) 下载最新一版的 `airi-zh-patch-zhXX.zip`（约 1.2GB）
+2. 解压到任意位置
+3. 双击 `安装中文补丁.bat`
+4. 启动 AIRI
 
-```
-<AIRI 安装目录>\resources\app.asar
-```
+**方式二：自己构建（适合开发者）**
 
-覆盖前请先备份原文件。
+见下方「构建」一节。
 
-**路线 B：自己构建**
-
-见下一节。
+> **为什么安装包不在仓库里**：`app.asar` 约 1.2GB，超过 GitHub 单文件 100MB 上限，因此通过 Releases 分发。仓库只放词典与构建脚本。
 
 ### 构建
 
@@ -186,19 +185,18 @@ How coverage is measured: every `.js`/`.mjs` file in the bundle is scanned byte-
 
 ### Installation
 
-**Option A: prebuilt package**
+**Method 1: Download the prebuilt patch (for most users)**
 
-Grab the patched `app.asar` from [Releases](../../releases) and overwrite:
+1. Grab the latest `airi-zh-patch-zhXX.zip` from [Releases](../../releases) (~1.2 GB)
+2. Unzip it anywhere you like
+3. Double-click `安装中文补丁.bat`
+4. Launch AIRI
 
-```
-<AIRI install dir>\resources\app.asar
-```
+**Method 2: Build it yourself (for developers)**
 
-Back up the original file first.
+See the "Building" section below.
 
-**Option B: build it yourself**
-
-See below.
+> **Why the installer isn't in this repo**: `app.asar` is roughly 1.2 GB, well past GitHub's 100 MB per-file limit, so it ships through Releases. This repository holds only the dictionaries and the build scripts.
 
 ### Building
 
