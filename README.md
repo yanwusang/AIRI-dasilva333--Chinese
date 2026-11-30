@@ -10,7 +10,7 @@
 
 给 **AIRI**（`ai.moeru.airi.dasilva333`，Electron 桌面应用）做的**简体中文汉化补丁**。安装后，界面上的英文会被替换成人工校对的中文，源码一行不改。
 
-当前版本 **zh22**，共 **8,857** 条词条。
+当前版本 **zh23**，共 **8,857** 条词条。
 
 ### 原理
 
@@ -40,13 +40,16 @@ AIRI 装好后，全部前端代码压在一个 `resources/app.asar` 里（约 1
 
 | 项 | 值 |
 | --- | --- |
-| 版本 | **zh22** |
+| 版本 | **zh23** |
 | 词典键数 | **8,857** |
 | 词典文件 | 36 份（`dicts/`） |
 | 覆盖界面 | 设置页、聊天、舞台、角色卡创建向导、模型市场、引导流程、插件、托盘菜单、原生对话框、记忆、语音、街机、排练室、导演监视器、控制条等 |
+| 补丁包 sha256（zh23） | `DF71D5A1E5A33972F09577B5E78A27D4B2741DD194770460F1BA6AA0A9627131` |
 | 原版 `app.asar` sha256 | `C2618E5F66AF9E560696363290E355B04AAC51B3B4DFC2FF4715D13D90D9E8E3` |
 
 另有 54 条前缀匹配规则（patterns）与 68 条待运行时支持的中段占位模板，不计入上表键数。
+
+本仓库构建产出 **8857 键**。安装包版本随构建推进（当前 zh23），词典持续增补，键数只增不减。
 
 覆盖率的统计口径：对产物里全部 `.js/.mjs` 逐字节抽取字符串字面量（约 44.8 万条），排除语言包对象与代码残片后得到候选，再按「这个串会不会显示在屏幕上给人读」逐条判。详见 `docs/残留清单.md`。
 
@@ -143,7 +146,7 @@ AIRI 由 [moeru-ai](https://github.com/moeru-ai/airi) 开发，本项目与上�
 
 A **Simplified Chinese localization patch** for **AIRI** (`ai.moeru.airi.dasilva333`, an Electron desktop app). Once installed, English UI text is replaced with hand-proofread Chinese — without touching a single line of source code.
 
-Current release: **zh22**, **8,857** entries.
+Current release: **zh23**, **8,857** entries.
 
 ### How it works
 
@@ -173,13 +176,16 @@ The main process is the exception: tray menus and native dialogs aren't in the D
 
 | Item | Value |
 | --- | --- |
-| Version | **zh22** |
+| Version | **zh23** |
 | Dictionary entries | **8,857** |
 | Dictionary files | 36 (in `dicts/`) |
 | Covered surfaces | settings, chat, stage, character-card wizard, model marketplace, onboarding, plugins, tray menu, native dialogs, memory, voice, arcade, rehearsal room, director's monitor, control strip, and more |
+| Patch sha256 (zh23) | `DF71D5A1E5A33972F09577B5E78A27D4B2741DD194770460F1BA6AA0A9627131` |
 | Original `app.asar` sha256 | `C2618E5F66AF9E560696363290E355B04AAC51B3B4DFC2FF4715D13D90D9E8E3` |
 
 54 prefix-match rules (patterns) and 68 mid-sentence templates awaiting runtime support are kept separately and not counted above.
+
+A build from this repository yields **8,857 entries**. The installer version moves with each build (currently zh23); the dictionaries only ever grow, so the key count never decreases.
 
 How coverage is measured: every `.js`/`.mjs` file in the bundle is scanned byte-by-byte for string literals (~448k of them). Locale objects and code fragments are filtered out, and every remaining candidate is judged by one rule — *does this string ever get rendered for a human to read?* Details in `docs/残留清单.md`.
 
