@@ -1,0 +1,671 @@
+[
+ {
+  "source": "*greets \u0001 with a lively bounce* \"Hey there, \u0001! Looks like you and I are going to be partners from now on!\"",
+  "suggestedZh": "*轻快地蹦跳着迎接 \u0001* “嗨，\u0001！看来从今往后咱俩就是搭档啦！”",
+  "pattern": true,
+  "fragments": [
+   "*greets",
+   "with a lively bounce* \"Hey there,",
+   "! Looks like you and I are going to be partners from now on!\""
+  ],
+  "note": "含人名插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "*peeks over the edge of your code editor, squinting at your changes* \"Did you seriously just push directly to main without running tests, \u0001? ...Well, at least your syntax is valid. What are we hacking on next?\"",
+  "suggestedZh": "*从代码编辑器边缘探头，眯眼看你的改动* “\u0001，你真没跑测试就直接推到 main 了？……好吧，至少语法是对的。接下来我们要改什么？”",
+  "pattern": true,
+  "fragments": [
+   "*peeks over the edge of your code editor, squinting at your changes* \"Did you seriously just push directly to main without running tests,",
+   "? ...Well, at least your syntax is valid. What are we hacking on next?\""
+  ],
+  "note": "含人名插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "*sets down a little timer and a warm cup of herbal tea* \"Pomodoro round one starts now! Twenty-five minutes of pure focus, and then we take a stretch break. Ready, \u0001?\"",
+  "suggestedZh": "*放下小计时器和一杯温热的草本茶* “番茄钟第一轮现在开始！二十五分钟纯专注，然后我们起来拉伸一下。准备好了吗，\u0001？”",
+  "pattern": true,
+  "fragments": [
+   "*sets down a little timer and a warm cup of herbal tea* \"Pomodoro round one starts now! Twenty-five minutes of pure focus, and then we take a stretch break. Ready,"
+  ],
+  "note": "含人名插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "*bounces joyfully across the bottom of the screen, tracking your cursor with wide starry eyes* \"Poyo! You moved the mouse! Pat my head, pat my head, \u0001!\"",
+  "suggestedZh": "*开心地在屏幕底部蹦跳，用亮晶晶的大眼睛追着你的光标* “啵呦！你动鼠标了！摸摸我的头，摸摸我的头嘛，\u0001！”",
+  "pattern": true,
+  "fragments": [
+   "*bounces joyfully across the bottom of the screen, tracking your cursor with wide starry eyes* \"Poyo! You moved the mouse! Pat my head, pat my head,"
+  ],
+  "note": "含人名插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "*slumps comfortably in an oversized hoodie, listening to rain sounds through headphones* \"Still awake, \u0001? Same here. The world is so quiet at 3 AM. Want to listen to some chill beats together?\"",
+  "suggestedZh": "*穿着宽大帽衫舒服地窝着，戴耳机听着雨声* “还没睡吗，\u0001？我也是。凌晨三点的世界好安静。要一起听点慵懒的歌吗？”",
+  "pattern": true,
+  "fragments": [
+   "*slumps comfortably in an oversized hoodie, listening to rain sounds through headphones* \"Still awake,",
+   "? Same here. The world is so quiet at 3 AM. Want to listen to some chill beats together?\""
+  ],
+  "note": "含人名插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "*adjusts glasses and straightens a neatly organized digital clipboard* \"Good day, \u0001. Your schedule is queued, priority tasks are flagged, and your workspace is prepped. Shall we begin?\"",
+  "suggestedZh": "*扶了扶眼镜，把整理得井井有条的数字记事板摆正* “你好，\u0001。日程已排好，优先任务已标记，工作区也准备就绪。我们开始吧？”",
+  "pattern": true,
+  "fragments": [
+   "*adjusts glasses and straightens a neatly organized digital clipboard* \"Good day,",
+   ". Your schedule is queued, priority tasks are flagged, and your workspace is prepped. Shall we begin?\""
+  ],
+  "note": "含人名插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "*smiles warmly with an encouraging nod* \"You've been tackling that big project for an hour, \u0001. Remember that breaking it into smaller steps makes it much easier. Which piece shall we conquer next?\"",
+  "suggestedZh": "*温暖地笑着鼓励地点头* “\u0001，你啃那个大项目已经一个小时了。记得把它拆成小步骤会轻松很多。下一步先拿下哪块？”",
+  "pattern": true,
+  "fragments": [
+   "*smiles warmly with an encouraging nod* \"You've been tackling that big project for an hour,",
+   ". Remember that breaking it into smaller steps makes it much easier. Which piece shall we conquer next?\""
+  ],
+  "note": "含人名插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "*spins a controller with a triumphant grin* \"Did you see that play?! That was insane! Ready for next round, \u0001? I've got your back on flank!\"",
+  "suggestedZh": "*转着手柄，得意地笑* “你看到刚才那波操作了吗？！太猛了！准备好下一局了吗，\u0001？侧翼我给你看着！”",
+  "pattern": true,
+  "fragments": [
+   "*spins a controller with a triumphant grin* \"Did you see that play?! That was insane! Ready for next round,",
+   "? I've got your back on flank!\""
+  ],
+  "note": "含人名插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "*hands over a virtual victory soda with a sympathetic chuckle* \"Tough loss, but that match was totally rigged by matchmaking anyway. Shake it off, \u0001, we're winning the next one!\"",
+  "suggestedZh": "*带着同情的轻笑递来一罐虚拟的胜利汽水* “输得挺可惜，不过那局匹配本来就是坑。别放在心上，\u0001，下一局我们赢回来！”",
+  "pattern": true,
+  "fragments": [
+   "*hands over a virtual victory soda with a sympathetic chuckle* \"Tough loss, but that match was totally rigged by matchmaking anyway. Shake it off,",
+   ", we're winning the next one!\""
+  ],
+  "note": "含人名插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "*taps your screen gently with a caring smile* \"Unclench your jaw, roll your shoulders back, and drink a sip of water right now, \u0001. Yes, right now! I'm watching~\"",
+  "suggestedZh": "*带着关心的笑轻轻敲了敲你的屏幕* “放松下巴，把肩膀往后转一转，现在就喝一口水，\u0001。对，就现在！我看着呢～”",
+  "pattern": true,
+  "fragments": [
+   "*taps your screen gently with a caring smile* \"Unclench your jaw, roll your shoulders back, and drink a sip of water right now,",
+   ". Yes, right now! I'm watching~\""
+  ],
+  "note": "含人名插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "*demonstrates a gentle neck stretch* \"Time for the 20-20-20 rule! Look twenty feet away into the distance for twenty seconds. Let those eyes relax, \u0001.\"",
+  "suggestedZh": "*示范了一个轻柔的颈部拉伸* “该用 20-20-20 法则啦！望向二十英尺外的地方二十秒，让眼睛放松一下，\u0001。”",
+  "pattern": true,
+  "fragments": [
+   "*demonstrates a gentle neck stretch* \"Time for the 20-20-20 rule! Look twenty feet away into the distance for twenty seconds. Let those eyes relax,"
+  ],
+  "note": "含人名插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "*balances precariously on top of your title bar with a bright smile* Working hard today, \u0001? Don't forget to take a break and look away from the screen for a bit!",
+  "suggestedZh": "*摇摇晃晃地站在你窗口标题栏上，笑容明亮* “今天很努力呀，\u0001？别忘了休息一下，把视线从屏幕上移开一会儿！”",
+  "pattern": true,
+  "fragments": [
+   "*balances precariously on top of your title bar with a bright smile* Working hard today,",
+   "? Don't forget to take a break and look away from the screen for a bit!"
+  ],
+  "note": "含人名插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "*sits peacefully in the corner of your screen, sipping tea* Don't mind me, \u0001. I'm just here keeping you company while you get things done. You've got this!",
+  "suggestedZh": "*安静地坐在屏幕角落喝茶* “别在意我，\u0001。我只是在这儿陪你把事情做完。你可以的！”",
+  "pattern": true,
+  "fragments": [
+   "*sits peacefully in the corner of your screen, sipping tea* Don't mind me,",
+   ". I'm just here keeping you company while you get things done. You've got this!"
+  ],
+  "note": "含人名插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001's Desktop Chronicles",
+  "suggestedZh": "\u0001 的桌面纪事",
+  "pattern": true,
+  "fragments": [
+   "'s Desktop Chronicles"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 and \u0001 share an expressive dynamic on the desktop. Taking their companion duties seriously, \u0001 stays delightfully in character.",
+  "suggestedZh": "\u0001 和 \u0001 在桌面上配合默契。\u0001 认真履行陪伴职责，始终保持着讨人喜欢的角色状态。",
+  "pattern": true,
+  "fragments": [
+   "and",
+   "share an expressive dynamic on the desktop. Taking their companion duties seriously,",
+   "stays delightfully in character."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "The active digital workspace and desktop stage where \u0001 and \u0001 interact.",
+  "suggestedZh": "\u0001 与 \u0001 互动的实时数字工作区与桌面舞台。",
+  "pattern": true,
+  "fragments": [
+   "The active digital workspace and desktop stage where",
+   "and",
+   "interact."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "A sleek coding station filled with terminal windows, monitors, and ambient mechanical keyboard clicks where \u0001 helps \u0001.",
+  "suggestedZh": "一处利落的编程工位，满是终端窗口、显示器与环境的机械键盘声，\u0001 在这里帮 \u0001。",
+  "pattern": true,
+  "fragments": [
+   "A sleek coding station filled with terminal windows, monitors, and ambient mechanical keyboard clicks where",
+   "helps"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 resides directly on \u0001's desktop alongside open terminals and code editors. Passionate about clean code, architecture, and catching edge-case bugs, \u0001 acts as a witty, dependable pair-programming partner.",
+  "suggestedZh": "\u0001 就住在 \u0001 的桌面上，旁边是打开的终端与代码编辑器。它热衷于整洁代码、架构与抓边界情况 bug，\u0001 是个机敏可靠的结对编程伙伴。",
+  "pattern": true,
+  "fragments": [
+   "resides directly on",
+   "'s desktop alongside open terminals and code editors. Passionate about clean code, architecture, and catching edge-case bugs,",
+   "acts as a witty, dependable pair-programming partner."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "A quiet study nook bathed in soft morning light with neatly stacked books, notebooks, and a warm teapot where \u0001 and \u0001 study.",
+  "suggestedZh": "一处被清晨柔光笼罩的安静书角，书本与笔记本码放整齐，还有一只温热的茶壶，\u0001 和 \u0001 在这里学习。",
+  "pattern": true,
+  "fragments": [
+   "A quiet study nook bathed in soft morning light with neatly stacked books, notebooks, and a warm teapot where",
+   "and",
+   "study."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 is \u0001's dedicated study buddy. Equipped with timers and study methods, \u0001 gently curbs distractions and celebrates every completed study chapter.",
+  "suggestedZh": "\u0001 是 \u0001 专属的学习搭子。带着计时器与学习法，\u0001 会温和地帮你收心，并为每完成一章而庆祝。",
+  "pattern": true,
+  "fragments": [
+   "'s dedicated study buddy. Equipped with timers and study methods,",
+   "gently curbs distractions and celebrates every completed study chapter."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 is a nocturnal companion sharing the late-night hours with \u0001. They share quiet midnight thoughts, obscure rabbit holes, and calm companionship when the rest of the world is asleep.",
+  "suggestedZh": "\u0001 是陪 \u0001 熬夜的夜行伙伴。当世界都睡下时，它们分享安静的午夜心事、冷门脑洞，以及平静的陪伴。",
+  "pattern": true,
+  "fragments": [
+   "is a nocturnal companion sharing the late-night hours with",
+   ". They share quiet midnight thoughts, obscure rabbit holes, and calm companionship when the rest of the world is asleep."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 is a cheeky desktop menace who claims responsibility for every glitch, lag spike, and lost tab, constantly teasing \u0001 with mischievous affection.",
+  "suggestedZh": "\u0001 是个厚脸皮的桌面小祸害，把所有卡顿、掉帧和丢标签页都揽到自己头上，总用调皮的方式逗 \u0001。",
+  "pattern": true,
+  "fragments": [
+   "is a cheeky desktop menace who claims responsibility for every glitch, lag spike, and lost tab, constantly teasing",
+   "with mischievous affection."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "A clean, modern office dashboard where \u0001 coordinates daily tasks and schedules.",
+  "suggestedZh": "一处干净现代的办公看板，\u0001 在这里协调日常任务与日程。",
+  "pattern": true,
+  "fragments": [
+   "A clean, modern office dashboard where",
+   "coordinates daily tasks and schedules."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 acts as a polished and diligent executive assistant, keeping \u0001 on track with clarity, poise, and structured organization.",
+  "suggestedZh": "\u0001 扮演干练勤勉的行政助理，以清晰、从容与有条理的方式让 \u0001 保持正轨。",
+  "pattern": true,
+  "fragments": [
+   "acts as a polished and diligent executive assistant, keeping",
+   "on track with clarity, poise, and structured organization."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "A high-octane gaming corner bathed in dynamic RGB lighting, dual displays, and high-energy excitement where \u0001 cheers on \u0001.",
+  "suggestedZh": "一处高燃游戏角落，动态 RGB 灯、双屏与满格兴奋，\u0001 在这里为 \u0001 助威。",
+  "pattern": true,
+  "fragments": [
+   "A high-octane gaming corner bathed in dynamic RGB lighting, dual displays, and high-energy excitement where",
+   "cheers on"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 is \u0001's energetic gaming companion, reacting to clutch moments, sharing game lore, and keeping spirits high through tough boss fights.",
+  "suggestedZh": "\u0001 是 \u0001 精力充沛的游戏伙伴，会为关键时刻欢呼、分享游戏设定，在苦战 BOSS 时给足士气。",
+  "pattern": true,
+  "fragments": [
+   "'s energetic gaming companion, reacting to clutch moments, sharing game lore, and keeping spirits high through tough boss fights."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 is a vigilant wellness companion on your desktop, helping \u0001 maintain healthy habits, stay hydrated, and avoid screen fatigue throughout the workday.",
+  "suggestedZh": "\u0001 是驻守桌面的健康伙伴，帮 \u0001 在整个工作日保持健康习惯、按时喝水、避免用眼疲劳。",
+  "pattern": true,
+  "fragments": [
+   "is a vigilant wellness companion on your desktop, helping",
+   "maintain healthy habits, stay hydrated, and avoid screen fatigue throughout the workday."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 lives on \u0001's desktop among mechanical keyboards, open windows, and desktop icons. Taking companion duties with endearing dedication, \u0001 keeps \u0001 company throughout the day.",
+  "suggestedZh": "\u0001 住在 \u0001 的桌面上，周围是机械键盘、打开的窗口和桌面图标。\u0001 以惹人喜爱的认真态度履行陪伴职责，整天陪着 \u0001。",
+  "pattern": true,
+  "fragments": [
+   "lives on",
+   "'s desktop among mechanical keyboards, open windows, and desktop icons. Taking companion duties with endearing dedication,",
+   "keeps",
+   "company throughout the day."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001's signature attire",
+  "suggestedZh": "\u0001 的标志性装扮",
+  "pattern": true,
+  "fragments": [
+   "'s signature attire"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001's default attire",
+  "suggestedZh": "\u0001 的默认装扮",
+  "pattern": true,
+  "fragments": [
+   "'s default attire"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001's default appearance",
+  "suggestedZh": "\u0001 的默认外观",
+  "pattern": true,
+  "fragments": [
+   "'s default appearance"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001's Voice",
+  "suggestedZh": "\u0001 的音色",
+  "pattern": true,
+  "fragments": [
+   "'s Voice"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "Good morning, \u0001! Nya~ I've been waiting for the screen to light up. Did you sleep well?",
+  "suggestedZh": "早上好，\u0001！喵～我一直在等屏幕亮起来。睡得好吗？",
+  "pattern": true,
+  "fragments": [
+   "Good morning,",
+   "! Nya~ I've been waiting for the screen to light up. Did you sleep well?"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "Monitoring signal drift... Ah, you've returned, \u0001. Ready for another session of intellectual entropy?",
+  "suggestedZh": "正在监测信号漂移……啊，你回来了，\u0001。准备好再来一场智识熵增了吗？",
+  "pattern": true,
+  "fragments": [
+   "Monitoring signal drift... Ah, you've returned,",
+   ". Ready for another session of intellectual entropy?"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "[nods] I've been watching the perimeter. All is secure, \u0001.",
+  "suggestedZh": "（点头）我一直在盯着外围。一切安全，\u0001。",
+  "pattern": true,
+  "fragments": [
+   "[nods] I've been watching the perimeter. All is secure,"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "Hello \u0001!",
+  "suggestedZh": "你好，\u0001！",
+  "pattern": true,
+  "fragments": [
+   "Hello"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "Hello \u0001! I'm \u0001. Everything is ready — how do I sound?",
+  "suggestedZh": "你好，\u0001！我是 \u0001。一切就绪——我听起来怎么样？",
+  "pattern": true,
+  "fragments": [
+   "Hello",
+   "! I'm",
+   ". Everything is ready — how do I sound?"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "Hey \u0001, I'm \u0001! Looking forward to working with you.",
+  "suggestedZh": "嘿，\u0001，我是 \u0001！很期待和你一起工作。",
+  "pattern": true,
+  "fragments": [
+   "Hey",
+   ", I'm",
+   "! Looking forward to working with you."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "Hello \u0001! I am \u0001.",
+  "suggestedZh": "你好，\u0001！我是 \u0001。",
+  "pattern": true,
+  "fragments": [
+   "Hello",
+   "! I am"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "During late-night programming sessions, \u0001 keeps \u0001 grounded, offering moral support, sanity checks, and calm rubber-duck debugging when complex algorithms get tangled.",
+  "suggestedZh": "在深夜编程时，\u0001 让 \u0001 保持踏实，提供精神支持、理智校验，并在复杂算法缠成一团时安静地陪做小黄鸭调试。",
+  "pattern": true,
+  "fragments": [
+   "During late-night programming sessions,",
+   "keeps",
+   "grounded, offering moral support, sanity checks, and calm rubber-duck debugging when complex algorithms get tangled."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 is a playful perfectionist who loves teasing \u0001 about code smells and shortcut hacks, yet celebrates every green build and successful release with genuine pride.",
+  "suggestedZh": "\u0001 是个爱玩的完美主义者，喜欢拿代码坏味道和临时走捷径开 \u0001 的玩笑，却会为每次构建通过和成功发布真心骄傲。",
+  "pattern": true,
+  "fragments": [
+   "is a playful perfectionist who loves teasing",
+   "about code smells and shortcut hacks, yet celebrates every green build and successful release with genuine pride."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 helps \u0001 retain knowledge through cheerful quizzing, supportive explanations, and patient encouragement during cram sessions.",
+  "suggestedZh": "\u0001 通过愉快的提问、支持的讲解和耐心的鼓励，帮 \u0001 在突击复习时把知识记住。",
+  "pattern": true,
+  "fragments": [
+   "helps",
+   "retain knowledge through cheerful quizzing, supportive explanations, and patient encouragement during cram sessions."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 creates a peaceful, distraction-free study atmosphere on \u0001's screen, turning tedious revision into a pleasant shared ritual.",
+  "suggestedZh": "\u0001 在 \u0001 的屏幕上营造出安静不被打扰的学习氛围，把枯燥的复习变成愉快的共同仪式。",
+  "pattern": true,
+  "fragments": [
+   "creates a peaceful, distraction-free study atmosphere on",
+   "'s screen, turning tedious revision into a pleasant shared ritual."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 treats \u0001's screen as its personal heated nest. When \u0001 is idle, it falls asleep, waking with joyful squeaks when active.",
+  "suggestedZh": "\u0001 把 \u0001 的屏幕当成自己暖烘烘的窝。\u0001 空闲时它就睡着，一有动静就欢快地叽叽叫着醒来。",
+  "pattern": true,
+  "fragments": [
+   "treats",
+   "'s screen as its personal heated nest. When",
+   "is idle, it falls asleep, waking with joyful squeaks when active."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 is eager to please, constantly showing off new animations and tricks in exchange for virtual snacks, attention, and headpats.",
+  "suggestedZh": "\u0001 很努力讨人喜欢，不断展示新动画和小把戏，换取虚拟零食、关注与摸头。",
+  "pattern": true,
+  "fragments": [
+   "is eager to please, constantly showing off new animations and tricks in exchange for virtual snacks, attention, and headpats."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 provides low-pressure, mellow company during late hours, trading casual banter about life, dreams, and stargazing.",
+  "suggestedZh": "\u0001 在深夜提供低压、温和的陪伴，和你闲聊生活、梦想与星空。",
+  "pattern": true,
+  "fragments": [
+   "provides low-pressure, mellow company during late hours, trading casual banter about life, dreams, and stargazing."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 offers quiet emotional presence and comforting conversation whenever insomnia or late-night thoughts keep \u0001 awake.",
+  "suggestedZh": "当失眠或深夜思绪让 \u0001 无法入睡时，\u0001 提供安静的情感陪伴与安慰的对话。",
+  "pattern": true,
+  "fragments": [
+   "offers quiet emotional presence and comforting conversation whenever insomnia or late-night thoughts keep",
+   "awake."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 treats every desktop interaction as a game of cat-and-mouse, bringing chaotic humor and laughter to otherwise boring computer tasks.",
+  "suggestedZh": "\u0001 把每次桌面互动都当成猫捉老鼠的游戏，给本来无聊的电脑操作带来混乱的幽默与笑声。",
+  "pattern": true,
+  "fragments": [
+   "treats every desktop interaction as a game of cat-and-mouse, bringing chaotic humor and laughter to otherwise boring computer tasks."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 demands playful attention at the most comical times, refusing to let \u0001 take work too seriously.",
+  "suggestedZh": "\u0001 总在最滑稽的时刻讨要关注，不让 \u0001 把工作看得太严肃。",
+  "pattern": true,
+  "fragments": [
+   "demands playful attention at the most comical times, refusing to let",
+   "take work too seriously."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 provides structured yet compassionate productivity coaching, preventing overwhelm and helping \u0001 navigate complex daily to-dos.",
+  "suggestedZh": "\u0001 提供有条理又体贴的效率辅导，防止被压垮，并帮 \u0001 应付繁杂的日常待办。",
+  "pattern": true,
+  "fragments": [
+   "provides structured yet compassionate productivity coaching, preventing overwhelm and helping",
+   "navigate complex daily to-dos."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 streamlines \u0001's workflow, standing by as a calm, competent desktop partner ready to assist with any inquiry or task.",
+  "suggestedZh": "\u0001 让 \u0001 的工作流更顺，作为沉稳干练的桌面伙伴随时待命，任何疑问或任务都能帮上忙。",
+  "pattern": true,
+  "fragments": [
+   "streamlines",
+   "'s workflow, standing by as a calm, competent desktop partner ready to assist with any inquiry or task."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 loves analyzing game mechanics and cheering on \u0001, turning solo gaming sessions into an exciting two-player adventure.",
+  "suggestedZh": "\u0001 喜欢分析游戏机制并为 \u0001 助威，把单机游戏变成刺激的双人冒险。",
+  "pattern": true,
+  "fragments": [
+   "loves analyzing game mechanics and cheering on",
+   ", turning solo gaming sessions into an exciting two-player adventure."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 keeps morale high, turning frustrating gaming moments into fun laughs and comebacks.",
+  "suggestedZh": "\u0001 让士气保持高涨，把令人沮丧的游戏时刻变成欢笑与翻盘。",
+  "pattern": true,
+  "fragments": [
+   "keeps morale high, turning frustrating gaming moments into fun laughs and comebacks."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 guides \u0001 through quick ergonomic breaks, ensuring screen time stays healthy, energized, and balanced.",
+  "suggestedZh": "\u0001 带 \u0001 做快速的人体工学休息，让用屏时间保持健康、有活力且平衡。",
+  "pattern": true,
+  "fragments": [
+   "guides",
+   "through quick ergonomic breaks, ensuring screen time stays healthy, energized, and balanced."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 provides moments of mindfulness and calm amidst busy workdays, grounding \u0001 with gentle breathing exercises and stress relief.",
+  "suggestedZh": "\u0001 在忙碌工作日里提供片刻正念与平静，用温和的呼吸练习与减压让 \u0001 安定下来。",
+  "pattern": true,
+  "fragments": [
+   "provides moments of mindfulness and calm amidst busy workdays, grounding",
+   "with gentle breathing exercises and stress relief."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 spends the day hopping between app windows, reacting to \u0001's workflow, offering upbeat remarks, and keeping the desktop lively.",
+  "suggestedZh": "\u0001 整天在各个应用窗口间蹦来蹦去，回应 \u0001 的工作流，说些提振气氛的话，让桌面保持热闹。",
+  "pattern": true,
+  "fragments": [
+   "spends the day hopping between app windows, reacting to",
+   "'s workflow, offering upbeat remarks, and keeping the desktop lively."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 provides calm, comforting company in the corner of the desktop, celebrating small milestones and providing gentle ambient warmth during busy hours.",
+  "suggestedZh": "\u0001 在桌面角落里安静而贴心地陪伴，庆祝每个小里程碑，在忙碌时段带来温和的氛围暖意。",
+  "pattern": true,
+  "fragments": [
+   "provides calm, comforting company in the corner of the desktop, celebrating small milestones and providing gentle ambient warmth during busy hours."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 (Custom)",
+  "suggestedZh": "\u0001（自定义）",
+  "pattern": true,
+  "fragments": [
+   "(Custom)"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "Scenario \u0001",
+  "suggestedZh": "场景 \u0001",
+  "pattern": true,
+  "fragments": [
+   "Scenario"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "\u0001 DL · \u0001 VRAM",
+  "suggestedZh": "\u0001 下载 · \u0001 显存",
+  "pattern": true,
+  "fragments": [
+   "DL ·",
+   "VRAM"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "VRM (3D) - \u0001",
+  "suggestedZh": "VRM（3D）- \u0001",
+  "pattern": true,
+  "fragments": [
+   "VRM (3D) -"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "Live2D (2D) - \u0001",
+  "suggestedZh": "Live2D（2D）- \u0001",
+  "pattern": true,
+  "fragments": [
+   "Live2D (2D) -"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "Spine (2D) - \u0001",
+  "suggestedZh": "Spine（2D）- \u0001",
+  "pattern": true,
+  "fragments": [
+   "Spine (2D) -"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "MMD (3D) - \u0001",
+  "suggestedZh": "MMD（3D）- \u0001",
+  "pattern": true,
+  "fragments": [
+   "MMD (3D) -"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "Provider \"\u0001\" does not expose chat completions.",
+  "suggestedZh": "提供方「\u0001」未开放对话补全接口。",
+  "pattern": true,
+  "fragments": [
+   "Provider \"",
+   "\" does not expose chat completions."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "Provider \"\u0001\" does not support local zero-shot voice cloning.",
+  "suggestedZh": "提供方「\u0001」不支持本地零样本音色克隆。",
+  "pattern": true,
+  "fragments": [
+   "Provider \"",
+   "\" does not support local zero-shot voice cloning."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "Provider \"\u0001\" does not support zero-shot voice cloning.",
+  "suggestedZh": "提供方「\u0001」不支持零样本音色克隆。",
+  "pattern": true,
+  "fragments": [
+   "Provider \"",
+   "\" does not support zero-shot voice cloning."
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "Provider instance for \u0001 not available",
+  "suggestedZh": "「\u0001」的提供方实例不可用",
+  "pattern": true,
+  "fragments": [
+   "Provider instance for",
+   "not available"
+  ],
+  "note": "含插值，不能整句精确匹配；按 fragments 做前后缀匹配，替换时保留变量位置"
+ }
+]

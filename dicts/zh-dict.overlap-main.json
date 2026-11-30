@@ -1,0 +1,74 @@
+[
+ {
+  "match": "Failed to retrieve task: Task not found",
+  "tier": "tier1"
+ },
+ {
+  "match": "Generation failed",
+  "tier": "tier1"
+ },
+ {
+  "match": "Internal error",
+  "tier": "tier1"
+ },
+ {
+  "match": "Request cancelled",
+  "tier": "tier1"
+ },
+ {
+  "match": "AnimaDex Wizard",
+  "tier": "tier1"
+ },
+ {
+  "match": "Invalid input",
+  "tier": "tier1"
+ },
+ {
+  "match": "Unknown error.",
+  "tier": "tier1"
+ },
+ {
+  "match": "Client cancelled task execution.",
+  "tier": "tier1"
+ },
+ {
+  "match": "Companion Wizard",
+  "tier": "tier1"
+ },
+ {
+  "match": "Invalid Date",
+  "tier": "tier1"
+ },
+ {
+  "match": "Invalid hostname",
+  "tier": "tier1"
+ },
+ {
+  "match": "Invalid protocol",
+  "tier": "tier1"
+ },
+ {
+  "match": "Invalid token",
+  "tier": "tier1"
+ },
+ {
+  "match": "Method not found",
+  "tier": "tier1"
+ },
+ {
+  "match": "No errors",
+  "tier": "tier1"
+ },
+ {
+  "match": "Request was cancelled",
+  "tier": "tier1"
+ },
+ {
+  "match": "Task cancelled or completed",
+  "tier": "tier1"
+ },
+ {
+  "match": "URL cannot use javascript:, data:, or vbscript: scheme",
+  "tier": "tier1"
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "source": "Error: {headline} - {note}",
+  "suggestedZh": "错误：{headline} - {note}",
+  "tier": "tier1",
+  "region": "主分包",
+  "residueId": "R0338",
+  "pattern": true,
+  "fragments": [
+   "Error:"
+  ],
+  "note": "含插值/占位，不能整句替换；按 fragments 做前后缀匹配，替换时保留变量位置"
+ },
+ {
+  "source": "Failed to link program: {0}",
+  "suggestedZh": "链接着色器程序失败：{0}",
+  "tier": "tier1",
+  "region": "主分包",
+  "residueId": "R0406",
+  "pattern": true,
+  "fragments": [
+   "Failed to link program:"
+  ],
+  "note": "含插值/占位，不能整句替换；按 fragments 做前后缀匹配，替换时保留变量位置"
+ }
+]

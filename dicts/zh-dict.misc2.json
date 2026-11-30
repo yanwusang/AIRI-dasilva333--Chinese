@@ -1,0 +1,13 @@
+{
+ "Animation not found:": "未找到动画：",
+ "Region not set.": "未设置区域。",
+ "Region not found in atlas:": "图集中未找到区域：",
+ "Attachment not found:": "未找到附件：",
+ "Physics bone not found:": "未找到物理骨骼：",
+ "IK Constraint not found:": "未找到 IK 约束：",
+ "Transform constraint not found:": "未找到变换约束：",
+ "Path constraint not found:": "未找到路径约束：",
+ "Physics constraint not found:": "未找到物理约束：",
+ "No texture set.": "未设置纹理。",
+ "No shader set.": "未设置着色器。"
+}

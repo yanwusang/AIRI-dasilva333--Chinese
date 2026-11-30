@@ -1,0 +1,28 @@
+# 构建产物与运行时数据（仓库里只放源料，不放产物）
+work/
+logs/
+dist/
+*.asar
+
+# 编辑器与 IDE 临时文件
+.vscode/
+.idea/
+*.swp
+*~
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 依赖与缓存
+node_modules/
+.npm/
+.cache/
+
+# 工作区与协作状态（不属于开源仓库内容）
+.dsh-master/
+
+# 备份文件
+*.bak
+*.bak*
